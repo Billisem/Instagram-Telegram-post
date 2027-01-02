@@ -1,0 +1,19 @@
+🛂 Koreyadagi vizalar · 6. HiKorea — onlayn xizmatlar
+
+▪️ Bu nima?
+hikorea.go.kr — Adliya vazirligining rasmiy sayti. Chet elliklar uchun ko'p ishlar shu yerdan qilinadi.
+
+▪️ Nimalar qilinadi?
+• Viza uzaytirish, status o'zgartirish arizalari
+• Idoraga navbat (방문예약)
+• Chiqish-kirish ruxsati (재입국허가)
+• Manzil va ma'lumot o'zgarishini xabar qilish
+• Qolish muddatini tekshirish
+
+▪️ Ro'yxatdan o'tish
+• Ro'yxatdan o'tgan chet ellik sifatida ARC raqami va ismingiz (ARC dagidek) bilan kirasiz
+• Sertifikat (공동인증서) yoki boshqa tasdiq usuli talab qilinishi mumkin
+
+▪️ Foydali
+• Onlayn arizada to'lov ba'zan arzonroq
+• Barcha ishlar onlayn bo'lmaydi. Ba'zi ishlar uchun idoraga borish kerak

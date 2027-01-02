@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kunlik Telegram posti. Ishlatish: python3 tg/send.py words|kiip|gram [--day N] [--dry]
+"""Kunlik Telegram posti. Ishlatish: python3 tg/send.py words|kiip|gram|visa [--day N] [--dry]
 Token faqat TG_BOT_TOKEN env dan olinadi. Hech qachon chop etilmaydi."""
 import sys, os, json, datetime, subprocess, urllib.request, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -53,7 +53,7 @@ def main():
     else:
         if kind == "k31": path = ROOT / "extra" / "k31.txt"
         else:
-            sub = "kiip" if kind == "kiip" else "grammar"; pre = "k" if kind == "kiip" else "g"
+            sub, pre = {"kiip": ("kiip", "k"), "gram": ("grammar", "g"), "visa": ("visa", "v")}[kind]
             path = ROOT / sub / f"{pre}{day:02d}.txt"
         text = path.read_text(encoding="utf-8").rstrip("\n")
         if not text.endswith(FOOT): text += "\n\n" + PROMO + "\n" + FOOT
