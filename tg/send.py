@@ -6,6 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 START = datetime.date(2027, 1, 3)   # 1-kun
 CH = "@BILLISEM_BLOG"
 FOOT = "📱Telegram 📱Instagram 😎Youtube\n♡ ㅤ ❍ㅤ ⎙ㅤ ⌲\nˡᶦᵏᵉ ᶜᵒᵐᵐᵉⁿᵗ ˢᵃᵛᵉ ˢʰᵃʳᵉ\n🇺🇿➖➖➖➖➖➖🇰🇷"
+PROMO = "TOPIK yoki KIIP imtihoningiz yaqinlashyapti, lekin siz imtihondan nechi ball olishingizni bilmayapsizmi? Quyidagi link orqali kirib mock test yechish orqali imtihondan necha ball ola olishingizni bilib oling.\nKirish: https://hanavon.app/"
 LINKS = {"📱Telegram": "https://t.me/BILLISEM_BLOG", "📱Instagram": "https://www.instagram.com/billisem_korea/", "😎Youtube": "https://www.youtube.com/@BILLISEM"}
 def u16(s): return len(s.encode("utf-16-le")) // 2
 def ents(text):
@@ -46,7 +47,7 @@ def main():
         out = ROOT / "out" / f"TOPIK2_40_soz_{d.isoformat()}.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
-        cap = "📚 Bugungi 40 ta TOPIK 2 so'z + test. Faylni brauzerda oching (telefonda ham ishlaydi). 🇺🇿➖➖➖➖➖➖🇰🇷"
+        cap = "📚 Bugungi 40 ta TOPIK 2 so'z + test. Faylni brauzerda oching (telefonda ham ishlaydi).\n\n" + PROMO + "\n🇺🇿➖➖➖➖➖➖🇰🇷"
         if dry: print("DRY ok", out.name, len(html)); return
         r = call("sendDocument", {"chat_id": CH, "caption": cap}, {"document": str(out)})
     else:
@@ -55,7 +56,7 @@ def main():
             sub = "kiip" if kind == "kiip" else "grammar"; pre = "k" if kind == "kiip" else "g"
             path = ROOT / sub / f"{pre}{day:02d}.txt"
         text = path.read_text(encoding="utf-8").rstrip("\n")
-        if not text.endswith(FOOT): text += "\n" + FOOT
+        if not text.endswith(FOOT): text += "\n\n" + PROMO + "\n" + FOOT
         if dry: print("DRY ok", len(text)); return
         r = call("sendMessage", {"chat_id": CH, "text": text, "entities": json.dumps(ents(text)), "disable_web_page_preview": "true"})
     mark.parent.mkdir(exist_ok=True); mark.write_text(str(r["message_id"]) + "\n")
