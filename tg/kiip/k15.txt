@@ -1,0 +1,21 @@
+📚 KIIP 5 · 주거 형태와 계약
+
+▪️ 주거 형태
+• 아파트, 빌라, 단독주택, 원룸
+• 전세 — katta garov puli to'lanadi, oylik to'lov yo'q
+• 월세 — 보증금 + oylik ijara
+
+▪️ Uy shartnomasida
+• 임대차 계약서 — ijara shartnomasi
+• 전입신고 — yangi manzilni ro'yxatdan o'tkazish
+• 확정일자 — garov puliga kafolat uchun sana tasdig'i
+
+✍️ Mini test:
+1) 보증금을 내고 매달 집세를 내는 것은?
+① 전세   ② 월세   ③ 매매   ④ 기숙사
+2) 이사 후 주소를 신고하는 것은?
+① 출생신고   ② 전입신고   ③ 혼인신고   ④ 사망신고
+3) 집을 빌려 주는 사람은?
+① 세입자   ② 집주인   ③ 이웃   ④ 관리인
+
+Javob: ② 월세 / ② 전입신고 / ② 집주인
