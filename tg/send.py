@@ -44,6 +44,7 @@ def main():
         html = (tpl.replace("/*WORDS*/[]", json.dumps(rows, ensure_ascii=False)).replace("__N__", "40")
                 .replace("__TITLE__", "TOPIK 2 · 40 ta so'z").replace("__SUB__", f"{day}-kun · testlar bilan").replace("__KEY__", f"t2w{day}"))
         out = ROOT / "out" / f"TOPIK2_40_soz_{d.isoformat()}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
         cap = "📚 Bugungi 40 ta TOPIK 2 so'z + test. Faylni brauzerda oching (telefonda ham ishlaydi). 🇺🇿➖➖➖➖➖➖🇰🇷"
         if dry: print("DRY ok", out.name, len(html)); return
